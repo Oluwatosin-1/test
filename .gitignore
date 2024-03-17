@@ -1,7 +1,6 @@
 /.dart_tool/
 /.idea/
 /build/
-/.vscode/
 
 /.flutter-plugins
 /.flutter-plugins-dependencies
@@ -10,3 +9,5 @@
 /pubspec.lock
 .git.zip
 .git
+config.bat
+node_modules
